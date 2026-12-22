@@ -258,11 +258,7 @@ export function useAiSidebarLocalAgent({
                       )
                       : event.message === "agent_refused"
                         ? t("aiAssistant.sidebar.agentRefused")
-                        : event.message === "connection_timeout"
-                          ? t("aiAssistant.sidebar.localConnectionTimeout")
-                          : event.message === "connection_failed"
-                            ? t("aiAssistant.sidebar.localConnectionFailed")
-                            : event.message,
+                        : event.message,
         );
       }
       if (activeRef.current?.requestId === event.requestId) {

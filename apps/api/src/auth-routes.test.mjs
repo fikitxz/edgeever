@@ -78,10 +78,6 @@ describe("auth route contracts", () => {
       authRequired: false,
       authenticated: true,
       demoMode: true,
-      readOnly: false,
-      publicSharingEnabled: true,
-      publicShareOrigin: null,
-      allowExternalObjectStorage: true,
       user: {
         id: "local",
         username: "owner",
